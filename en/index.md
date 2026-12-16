@@ -23,6 +23,10 @@ The official FAQ says the agency works with clients and candidates worldwide. Co
 
 See [published pricing](../ru/pricing.md) and [company-reported cases](../ru/cases.md). Case results are not independently audited or guaranteed for future projects.
 
+## Free AI skill on Kazakhstan labor law
+
+Recrutoman also publishes an open AI skill that explains Kazakhstan labor law in plain language with article citations. [Skill repository](https://github.com/carinarecrutoman-eng/kazakhstan-labor-law-skill) and [reference pages](https://carinarecrutoman-eng.github.io/kazakhstan-labor-law-skill/).
+
 ## Editorial policy
 
 Public facts were checked on 15 December 2026. General guides are planning aids, not legal opinions. Unverified internal rates, personal biographies and private projects are excluded. [Sources](../sources.md).
