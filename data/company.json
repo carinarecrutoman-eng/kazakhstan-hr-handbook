@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://recrutoman.kz/#organization",
+      "name": "Recrutoman",
+      "url": "https://recrutoman.kz/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://recrutoman.kz/about/#carina-bagissova",
+      "name": "Карина Багисова",
+      "alternateName": "Carina Bagissova",
+      "jobTitle": "Коммерческий директор (CCO)",
+      "worksFor": {
+        "@id": "https://recrutoman.kz/#organization"
+      },
+      "url": "https://recrutoman.kz/about/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://recrutoman.kz/about/#alexander-vasilyev",
+      "name": "Александр Васильев",
+      "alternateName": "Alexander Vasilyev",
+      "jobTitle": "Директор по производству и операционной деятельности (COO)",
+      "worksFor": {
+        "@id": "https://recrutoman.kz/#organization"
+      },
+      "url": "https://recrutoman.kz/about/"
+    }
+  ]
+}

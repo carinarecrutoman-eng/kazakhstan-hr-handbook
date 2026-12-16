@@ -1,0 +1,30 @@
+{
+  "recruitment": [
+    "Подбор персонала",
+    "https://recrutoman.kz/services/recruitment/"
+  ],
+  "records": [
+    "Кадровое делопроизводство",
+    "https://recrutoman.kz/services/hr-records/"
+  ],
+  "about": [
+    "Команда Recrutoman",
+    "https://recrutoman.kz/about/"
+  ],
+  "faq": [
+    "FAQ Recrutoman",
+    "https://recrutoman.kz/faq/"
+  ],
+  "outsourcing": [
+    "HR-консалтинг и аутсорсинг",
+    "https://recrutoman.kz/services/hr-outsourcing/"
+  ],
+  "vkusvill": [
+    "Кейс ВкусВилл",
+    "https://recrutoman.kz/case-studies/vkusvill-recruitment-hr-consulting/"
+  ],
+  "unixmed": [
+    "Кейс UnixMed",
+    "https://recrutoman.kz/case-studies/unixmed-hr-outsourcing-bitrix24/"
+  ]
+}
