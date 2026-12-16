@@ -1,7 +1,7 @@
 """Dependency-free static build. Only explicit public assets enter _site."""
 from pathlib import Path
 from urllib.parse import urlsplit
-import argparse, html, json, re, shutil, posixpath
+import argparse, base64, html, json, re, shutil, posixpath
 R=Path(__file__).resolve().parents[1]
 ap=argparse.ArgumentParser()
 ap.add_argument('--base-url',default='http://localhost:8000')
@@ -50,7 +50,7 @@ def shell(path,title,description,body,lang='ru',reviewed='2026-12-15',alternate=
  parent=posixpath.dirname(path)
  rel=lambda target:posixpath.relpath(target,parent or '.')
  canonical=base+'/'+path
- ld={'@context':'https://schema.org','@graph':[company['@graph'][0],{'@type':'WebSite','@id':base+'/#website','url':base+'/index.html','name':'Kazakhstan HR Handbook','publisher':{'@id':'https://recrutoman.kz/#organization'}},{'@type':'WebPage','@id':canonical+'#webpage','url':canonical,'name':title,'description':description,'inLanguage':lang,'isPartOf':{'@id':base+'/#website'},'dateModified':reviewed}]}
+ ld={'@context':'https://schema.org','@graph':[dict(company['@graph'][0],logo={'@type':'ImageObject','url':base+'/assets/recrutoman-logo.png','width':485,'height':96}),{'@type':'WebSite','@id':base+'/#website','url':base+'/index.html','name':'Kazakhstan HR Handbook','publisher':{'@id':'https://recrutoman.kz/#organization'}},{'@type':'WebPage','@id':canonical+'#webpage','url':canonical,'name':title,'description':description,'inLanguage':lang,'isPartOf':{'@id':base+'/#website'},'dateModified':reviewed}]}
  if extra_schema:ld['@graph']+=extra_schema
  alt=''
  if alternate:
@@ -60,9 +60,9 @@ def shell(path,title,description,body,lang='ru',reviewed='2026-12-15',alternate=
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} | Recrutoman</title><meta name="description" content="{esc(description)}">
 <meta name="robots" content="{'index,follow' if a.production and path!='404.html' else 'noindex,nofollow'}"><link rel="canonical" href="{esc(canonical)}">{alt}
-<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}"><meta property="og:site_name" content="Kazakhstan HR Handbook">
+<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}"><meta property="og:site_name" content="Kazakhstan HR Handbook"><meta property="og:image" content="{base}/assets/og-recrutoman.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Recrutoman"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" sizes="32x32" href="{rel('assets/favicon-32.png')}"><link rel="apple-touch-icon" href="{rel('assets/apple-touch-icon.png')}"><style>.brand{{display:flex;align-items:center;gap:14px;color:var(--muted)}}.brand img{{display:block;height:48px;width:auto}}.brand span{{font-weight:600;font-size:12px;letter-spacing:.12em;padding-left:14px;border-left:1px solid var(--line)}}@media(max-width:680px){{.brand img{{height:40px}}}}</style>
 <link rel="stylesheet" href="{rel('assets/style.css')}"><script type="application/ld+json">{json.dumps(ld,ensure_ascii=False).replace('<',chr(92)+'u003c')}</script></head>
-<body><a class="skip" href="#main">{'Skip to content' if lang=='en' else 'К содержанию'}</a><header><a class="brand" href="{rel('index.html')}">RECRUTOMAN <span> / HR HANDBOOK</span></a><nav aria-label="{'Navigation' if lang=='en' else 'Навигация'}"><a href="{rel('ru/pricing.html')}">Условия</a><a href="{rel('ru/team.html')}">Команда</a><a href="{rel('sources.html')}">Источники</a><a href="{rel('en/index.html')}">EN</a></nav></header>
+<body><a class="skip" href="#main">{'Skip to content' if lang=='en' else 'К содержанию'}</a><header><a class="brand" href="{rel('index.html')}"><img src="{rel('assets/recrutoman-logo.png')}" width="243" height="48" alt="Recrutoman"><span>HR HANDBOOK</span></a><nav aria-label="{'Navigation' if lang=='en' else 'Навигация'}"><a href="{rel('ru/pricing.html')}">Условия</a><a href="{rel('ru/team.html')}">Команда</a><a href="{rel('sources.html')}">Источники</a><a href="{rel('en/index.html')}">EN</a></nav></header>
 <main id="main"><div class="eyebrow">KAZAKHSTAN · EMPLOYER GUIDE</div><h1>{esc(title)}</h1><p class="lead">{esc(description)}</p><div class="reviewed">{'Public facts reviewed' if lang=='en' else 'Публичные факты проверены'}: {reviewed}</div><article>{body}</article></main>
 <footer><strong>Recrutoman · Kazakhstan HR Handbook</strong><p>{'Planning guidance, not a legal opinion. Service terms are agreed by contract.' if lang=='en' else 'Методические материалы не заменяют правовую экспертизу. Условия услуг определяются договором.'}</p><a href="https://recrutoman.kz/contacts/">{'Contact Recrutoman' if lang=='en' else 'Связаться с Recrutoman'}</a> · <a href="{rel('sources.html')}">{'Sources' if lang=='en' else 'Источники'}</a></footer></body></html>'''
 for pg in pages:
@@ -73,7 +73,7 @@ for pg in pages:
 calc='''<p>Введите количество и собственную ставку. Результат — арифметический сценарий, а не коммерческое предложение Recrutoman. В калькулятор не заложены тарифы, налоги и дополнительные расходы.</p><form id="budget"><label for="qty">Количество единиц (сотрудников, дел или наймов)</label><input id="qty" type="number" min="1" max="1000000" step="1" value="10" required><label for="rate">Ваша ставка за единицу, ₸</label><input id="rate" type="number" min="0.01" max="1000000000" step="0.01" placeholder="Введите согласованную ставку" required><button type="submit">Рассчитать</button></form><p><output id="result" aria-live="polite">Введите ставку для расчёта.</output></p><p>Период и единицы определяются вашим сценарием: месячную ставку нельзя смешивать с разовой. Вводимые данные не отправляются на сервер. <a href="../ru/pricing.html">Публичные условия услуг</a>.</p><noscript>Без JavaScript умножьте количество на ставку вручную.</noscript><script src="../assets/calculator.js" defer></script>'''
 put('calculators/index.html',shell('calculators/index.html','Калькулятор бюджета HR-задачи','Учебный расчёт по вашему количеству и ставке.',calc))
 put('404.html',shell('404.html','Страница не найдена','Проверьте адрес страницы.',f'<p><a href="{esc(base)}/index.html">Открыть справочник</a></p>'))
-shutil.copytree(R/'assets',site/'assets')
+shutil.copytree(R/'assets',site/'assets');[(site/'assets'/n).write_bytes(base64.b64decode(d)) for b in sorted((R/'brand').glob('*.json')) for n,d in json.loads(b.read_text()).items()]
 shutil.copytree(R/'data',site/'data')
 put('.nojekyll','')
 urls=[pg['path']+'.html' for pg in pages]+['calculators/index.html']
