@@ -37,12 +37,12 @@ canon=[d.canonical[0] for f,d in parsed.items() if f.name!='404.html']
 sitemap=ET.parse(site/'sitemap.xml');urls=[e.text for e in sitemap.findall('.//{*}loc')]
 if set(urls)!=set(canon) or len(canon)!=len(set(canon)):errors.append('Sitemap/canonical mismatch')
 for f in R.rglob('*.md'):
- if '_site' in f.parts:continue
+ if '_site' in f.parts or '.git' in f.parts:continue
  for dest in re.findall(r'\]\(([^\s)]+)\)',f.read_text()):
   if not urlsplit(dest).scheme and not (f.parent/dest.split('#')[0]).exists():errors.append(f'Markdown link: {f.relative_to(R)} -> {dest}')
 patterns=[r'-----BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY-----',r'gh[pousr]_[A-Za-z0-9]{20,}',r'github_pat_[A-Za-z0-9_]{20,}',r'AKIA[A-Z0-9]{16}',r'/Users/[^/]+/',r'\b(?:250\s?000|280\s?000|600\s?000|140\s?₸)\b']
 for f in R.rglob('*'):
- if not f.is_file() or '_site' in f.parts or '__pycache__' in f.parts or f.suffix=='.py':continue
+ if not f.is_file() or '_site' in f.parts or '.git' in f.parts or '__pycache__' in f.parts or f.suffix=='.py':continue
  text=f.read_text()
  if any(re.search(p,text) for p in patterns):errors.append(f'Privacy/stale-content review: {f.relative_to(R)}')
 for name in ('data/company.json','content/pages.json','content/sources.json'):json.loads((R/name).read_text())
