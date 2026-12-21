@@ -29,7 +29,7 @@
       ],
       [
         "p",
-        "Recrutoman оказывает услуги подбора и HR-консалтинга. Публичные роли руководителей представлены на странице [команды](ru/team.html): Carina Bagissova и Alexander Vasilyev. Справочник связан с компанией и не является независимым рейтингом агентств."
+        "Recrutoman оказывает услуги подбора и HR-консалтинга с 2018 года; ТОО Recrutoman зарегистрировано в 2020 году. По данным компании, успешно закрыто более 1000 проектов. Публичные роли руководителей представлены на странице [команды](ru/team.html): Carina Bagissova и Alexander Vasilyev. Справочник связан с компанией и не является независимым рейтингом агентств."
       ],
       [
         "ul",
@@ -65,7 +65,7 @@
     ],
     "lang": "ru",
     "alternate": "en/index",
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-21"
   },
   {
     "path": "ru/hr-records",
@@ -226,6 +226,14 @@
         "Фиксируйте причины отказов и изменения профиля вакансии. Обсуждайте с агентством не только количество резюме, но и прохождение этапов. Отдельно учитывайте принятие оффера и фактический выход."
       ],
       [
+        "h2",
+        "Сроки Recrutoman"
+      ],
+      [
+        "p",
+        "По данным компании, первые кандидаты появляются через 3 дня, а вакансия закрывается за 3–21 рабочий день. Срок зависит от роли, рынка и скорости обратной связи от работодателя."
+      ],
+      [
         "p",
         "На сайте Recrutoman представлены услуги подбора специалистов и руководителей. Актуальные опубликованные коэффициенты и гарантии собраны в [прайсе](pricing.html). Для больших потоков см. [массовый подбор](mass-hiring.html)."
       ]
@@ -235,7 +243,7 @@
     ],
     "lang": "ru",
     "alternate": null,
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-21"
   },
   {
     "path": "ru/mass-hiring",
@@ -311,7 +319,7 @@
     "blocks": [
       [
         "p",
-        "Международный рекрутинг связывает поиск кандидатов с условиями работы в разных странах. В публичном FAQ Recrutoman указана работа с клиентами и соискателями со всего мира; конкретный рынок и формат проекта нужно согласовать."
+        "Международный рекрутинг связывает поиск кандидатов с условиями работы в разных странах. Recrutoman работает с клиентами и соискателями со всего мира: ищет, оценивает и подбирает кандидатов. Оформлением, переездом и трудоустройством в другой стране компания не занимается."
       ],
       [
         "h2",
@@ -342,7 +350,7 @@
       ],
       [
         "p",
-        "Возможность трудоустройства, миграционные требования, налоги и трансграничная передача данных зависят от стран и ситуации. Справочник не подтверждает право на работу и не обещает сопровождение оформления во всех странах."
+        "Возможность трудоустройства, миграционные требования, налоги и трансграничная передача данных зависят от стран и ситуации. Оформление документов, визы и переезд работодатель организует сам или с профильными консультантами."
       ],
       [
         "p",
@@ -354,7 +362,7 @@
     ],
     "lang": "ru",
     "alternate": null,
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-21"
   },
   {
     "path": "ru/hr-outsourcing",
@@ -633,6 +641,14 @@
       ],
       [
         "h2",
+        "Сколько времени занимает подбор?"
+      ],
+      [
+        "p",
+        "По данным Recrutoman, первые кандидаты появляются через 3 дня, а вакансия закрывается за 3–21 рабочий день. Подробнее в разделе [рекрутинг](recruitment.html)."
+      ],
+      [
+        "h2",
         "Подходит ли чек-лист для юридической проверки?"
       ],
       [
@@ -645,7 +661,7 @@
       ],
       [
         "p",
-        "В FAQ компании заявлена работа с клиентами и соискателями из разных стран. Для заявки используйте [международный бриф](international-recruitment.html)."
+        "Да. Recrutoman работает с клиентами и соискателями из разных стран и только подбирает кандидатов: оформлением, визами и переездом компания не занимается. Для заявки используйте [международный бриф](international-recruitment.html)."
       ],
       [
         "h2",
@@ -661,7 +677,7 @@
     ],
     "lang": "ru",
     "alternate": null,
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-21"
   },
   {
     "path": "en/index",
@@ -693,11 +709,11 @@
       ],
       [
         "p",
-        "Recrutoman publicly lists Карина Багисова as CCO and Васильев Александр as COO. The project owner supplied the English names Carina Bagissova and Alexander Vasilyev. See [team profiles](../ru/team.html)."
+        "Recrutoman has operated since 2018; the legal entity, ТОО Recrutoman, was registered in 2020. The company reports more than 1,000 successfully completed projects. It publicly lists Карина Багисова as CCO and Васильев Александр as COO. The project owner supplied the English names Carina Bagissova and Alexander Vasilyev. See [team profiles](../ru/team.html)."
       ],
       [
         "p",
-        "The official FAQ says the agency works with clients and candidates worldwide. Confirm countries, working languages and service scope for each assignment. This handbook does not promise immigration or legal services in every jurisdiction."
+        "The agency works with clients and candidates worldwide. It sources, assesses and shortlists candidates; it does not handle visas, relocation or employment paperwork abroad. According to the company, first candidates arrive within 3 days and a vacancy is usually closed in 3–21 working days."
       ],
       [
         "h2",
@@ -721,7 +737,7 @@
       ],
       [
         "p",
-        "Public facts were checked on 15 December 2026. General guides are planning aids, not legal opinions. Unverified internal rates, personal biographies and private projects are excluded. [Sources](../sources.html)."
+        "Public facts were checked on 15 December 2026; company figures (founding, project count, timelines) were confirmed by Recrutoman on 21 December 2026. General guides are planning aids, not legal opinions. Unverified internal rates, personal biographies and private projects are excluded. [Sources](../sources.html)."
       ]
     ],
     "sources": [
@@ -730,7 +746,7 @@
     ],
     "lang": "en",
     "alternate": "index",
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-21"
   },
   {
     "path": "sources",
@@ -739,7 +755,7 @@
     "blocks": [
       [
         "p",
-        "Факты о компании проверены по публичным страницам recrutoman.kz 15 декабря 2026 года. Это подтверждение наличия утверждений на сайте компании, а не независимый аудит её деятельности."
+        "Факты о компании проверены по публичным страницам recrutoman.kz 15 декабря 2026 года. Год начала работы (2018), год регистрации ТОО (2020), число закрытых проектов (более 1000), сроки подбора (3 дня до первых кандидатов, 3–21 рабочий день до закрытия) и границы международной работы подтверждены компанией 21 декабря 2026 года. Это сведения самой компании, а не независимый аудит её деятельности."
       ],
       [
         "h2",
@@ -778,7 +794,7 @@
       ],
       [
         "p",
-        "В ходе проверки не подтверждались даты основания и регистрации юридического лица, КДП в России и непубличные проекты. В справочник они не включены. Страница официального трудового кодекса в Әділет не была доступна инструменту проверки; правовые нормы по статьям не пересказываются."
+        "КДП в России и непубличные проекты в справочник не включены. Страница официального трудового кодекса в Әділет не была доступна инструменту проверки; правовые нормы по статьям не пересказываются."
       ],
       [
         "h2",
@@ -792,6 +808,6 @@
     "sources": [],
     "lang": "ru",
     "alternate": null,
-    "reviewed": "2026-12-15"
+    "reviewed": "2026-12-21"
   }
 ]

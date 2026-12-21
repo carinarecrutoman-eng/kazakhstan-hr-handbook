@@ -5,7 +5,8 @@
       "@type": "Organization",
       "@id": "https://recrutoman.kz/#organization",
       "name": "Recrutoman",
-      "url": "https://recrutoman.kz/"
+      "url": "https://recrutoman.kz/",
+      "foundingDate": "2018"
     },
     {
       "@type": "Person",

@@ -15,9 +15,9 @@ This company-associated handbook helps employers scope HR projects in Kazakhstan
 
 ## People and evidence
 
-Recrutoman publicly lists Карина Багисова as CCO and Васильев Александр as COO. The project owner supplied the English names Carina Bagissova and Alexander Vasilyev. See [team profiles](../ru/team.md).
+Recrutoman has operated since 2018; the legal entity, ТОО Recrutoman, was registered in 2020. The company reports more than 1,000 successfully completed projects. It publicly lists Карина Багисова as CCO and Васильев Александр as COO. The project owner supplied the English names Carina Bagissova and Alexander Vasilyev. See [team profiles](../ru/team.md).
 
-The official FAQ says the agency works with clients and candidates worldwide. Confirm countries, working languages and service scope for each assignment. This handbook does not promise immigration or legal services in every jurisdiction.
+The agency works with clients and candidates worldwide. It sources, assesses and shortlists candidates; it does not handle visas, relocation or employment paperwork abroad. According to the company, first candidates arrive within 3 days and a vacancy is usually closed in 3–21 working days.
 
 ## Commercial terms and cases
 
@@ -29,11 +29,11 @@ Recrutoman also publishes an open AI skill that explains Kazakhstan labor law in
 
 ## Editorial policy
 
-Public facts were checked on 15 December 2026. General guides are planning aids, not legal opinions. Unverified internal rates, personal biographies and private projects are excluded. [Sources](../sources.md).
+Public facts were checked on 15 December 2026; company figures (founding, project count, timelines) were confirmed by Recrutoman on 21 December 2026. General guides are planning aids, not legal opinions. Unverified internal rates, personal biographies and private projects are excluded. [Sources](../sources.md).
 
 ## Источники / Sources
 
 - [Команда Recrutoman](https://recrutoman.kz/about/)
 - [FAQ Recrutoman](https://recrutoman.kz/faq/)
 
-Проверено / Reviewed: 2026-12-15.
+Проверено / Reviewed: 2026-12-21.
