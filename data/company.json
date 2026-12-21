@@ -2,11 +2,27 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": "EmploymentAgency",
       "@id": "https://recrutoman.kz/#organization",
       "name": "Recrutoman",
       "url": "https://recrutoman.kz/",
-      "foundingDate": "2018"
+      "foundingDate": "2018",
+      "alternateName": "Рекрутоман",
+      "telephone": "+7 778 610 90 78",
+      "email": "info@recrutoman.kz",
+      "areaServed": "KZ",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Масанчи, 104, офис 17",
+        "addressLocality": "Алматы",
+        "postalCode": "050022",
+        "addressCountry": "KZ"
+      },
+      "sameAs": [
+        "https://www.instagram.com/recrutoman/",
+        "https://t.me/katrinsviridoff",
+        "https://www.youtube.com/@recrutoman4274"
+      ]
     },
     {
       "@type": "Person",
