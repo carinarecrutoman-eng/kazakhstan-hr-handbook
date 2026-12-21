@@ -29,7 +29,8 @@ jobs:
       - name: Build production pages
         env:
           PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
-        run: python scripts/build.py --production --base-url "$PAGES_BASE_URL"
+        # A custom domain reports http:// until its certificate is issued; the site is always served over HTTPS.
+        run: python scripts/build.py --production --base-url "${PAGES_BASE_URL/#http:/https:}"
       - run: python scripts/check.py
       - uses: actions/upload-pages-artifact@v4
         with:

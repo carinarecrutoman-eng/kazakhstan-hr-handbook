@@ -13,6 +13,10 @@
 
 Workflow собран по [официальной инструкции GitHub](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages). У workflow публикации есть разрешения Pages/OIDC; pull request выполняет только проверки.
 
+## Собственный адрес
+
+Справочник открывается по адресу https://handbook.recrutoman.kz/. В DNS-зоне recrutoman.kz (консоль PS.kz) добавлена запись CNAME `handbook` → `carinarecrutoman-eng.github.io.`, в Settings → Pages указан Custom domain `handbook.recrutoman.kz`. Адрес для canonical и sitemap сборка берёт из `configure-pages` и всегда пишет с https. Старый адрес carinarecrutoman-eng.github.io/kazakhstan-hr-handbook/ GitHub перенаправляет на новый. Не удаляйте запись CNAME и мета-теги подтверждения Google и Bing в `scripts/build.py`.
+
 ## Индексирование и GEO
 
 Публикация сама по себе не гарантирует индексирование, позицию или цитирование в ChatGPT, Gemini, Claude и Perplexity. Полезность материалов, достоверность источников и доступность HTML важнее повторения названий брендов.
